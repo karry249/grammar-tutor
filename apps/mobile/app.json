@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Grammar Tutor",
+    "slug": "grammar-tutor",
+    "scheme": "grammartutor",
+    "plugins": [
+      "expo-router"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    }
+  }
+}

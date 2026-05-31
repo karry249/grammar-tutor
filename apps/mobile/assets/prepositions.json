@@ -1,0 +1,67 @@
+{
+  "topics": [
+    {
+      "slug": "prepositions",
+      "title": "Prepositions",
+      "audience": [
+        "middle",
+        "high",
+        "senior",
+        "college",
+        "ielts",
+        "pte"
+      ],
+      "lessons": [
+        {
+          "title": "Position vs Movement",
+          "excerpt": "IN/ON/AT for position; INTO/ONTO for movement.",
+          "content": [
+            {
+              "type": "h2",
+              "text": "What is a preposition?"
+            },
+            {
+              "type": "p",
+              "text": "A preposition shows relation of a noun/pronoun to something else."
+            },
+            {
+              "type": "callout",
+              "kind": "tip",
+              "text": "After a preposition, use the \u2013ing (gerund) form: 'before going'."
+            }
+          ],
+          "questions": [
+            {
+              "type": "select_preposition",
+              "prompt": {
+                "text": "The book is ___ the table.",
+                "options": [
+                  "in",
+                  "on",
+                  "at"
+                ]
+              },
+              "explanation": "ON is correct for surfaces.",
+              "choices": [
+                {
+                  "label": "in",
+                  "is_correct": false
+                },
+                {
+                  "label": "on",
+                  "is_correct": true
+                },
+                {
+                  "label": "at",
+                  "is_correct": false
+                }
+              ],
+              "points": 10,
+              "difficulty": "easy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
